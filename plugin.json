@@ -1,0 +1,29 @@
+{
+  "id": "kbju-state",
+  "name": "Счётчик КБЖУ (локальный)",
+  "version": "1.0.0",
+  "description": "Локальный дневной счётчик калорий, белков, жиров и углеводов: голосовые команды и инструменты для ИИ-агента, без сети.",
+  "author": "opencode-android",
+  "kind": "lua",
+  "main": "main.lua",
+  "api": 1,
+  "min_core": "0.11.2",
+  "category": "productivity",
+  "icon": "list",
+  "provides": ["commands", "tools"],
+  "permissions": ["commands", "tools", "storage"],
+  "settings": [
+    {
+      "key": "daily_kcal_limit",
+      "label": "Дневной лимит калорий",
+      "type": "number",
+      "default": 1500,
+      "min": 500,
+      "max": 10000
+    }
+  ],
+  "actions": [
+    { "id": "summary", "label": "Сводка за день" },
+    { "id": "reset", "label": "Сбросить день" }
+  ]
+}
