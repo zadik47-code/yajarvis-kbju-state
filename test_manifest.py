@@ -57,9 +57,11 @@ def main():
     pid = manifest.get("id")
     if not valid_id(pid) or pid in OFFICIAL_IDS:
         fail(f"некорректный или зарезервированный id {pid!r}")
-    for field in ("name", "version", "description"):
+    for field in ("name", "version", "description", "author"):
         if not str(manifest.get(field, "")).strip():
             fail(f"пустое поле {field}")
+    if not re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})", str(manifest.get("author", ""))):
+        fail(f"author должен быть GitHub-логином: {manifest.get('author')!r}")
     if not re.fullmatch(r"\d+\.\d+\.\d+", str(manifest.get("version", ""))):
         fail("version должен быть SemVer")
     if manifest.get("kind") != "lua" or manifest.get("main") != "main.lua":

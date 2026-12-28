@@ -2,7 +2,8 @@
 
 Локальный дневной счётчик калорий, белков, жиров и углеводов. Без сети, API-ключей и `network_allow`: еду оценивает ИИ-агент, плагин хранит итог за день и отдаёт готовую сводку.
 
-Плагин для [YaJarvis](https://github.com/newfpv/YaJarvis) — автор проекта **[newfpv (NewFPV)](https://github.com/newfpv)**.
+Плагин для [YaJarvis](https://github.com/newfpv/YaJarvis) — автор проекта **[newfpv (NewFPV)](https://github.com/newfpv)**.  
+Автор плагина: **[zadik47-code](https://github.com/zadik47-code)**.
 
 ## Что исправлено относительно черновика
 
